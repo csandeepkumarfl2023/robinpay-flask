@@ -5,6 +5,11 @@ import sys
 from os import path
 from setuptools import setup, find_packages
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 requirements = [
     'aniso8601>=0.82',

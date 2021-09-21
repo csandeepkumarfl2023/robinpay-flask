@@ -45,3 +45,5 @@ docs/_build
 #Eclipse/Aptana
 .project
 .pydevproject
+config.bat
+node_modules
